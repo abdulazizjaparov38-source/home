@@ -1,0 +1,16 @@
+.todo-container {
+  width: 400px;
+  margin: 30px auto;
+  font-family: Arial, sans-serif;
+}
+
+.todo-card {
+  border: 1px solid #ccc;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+}
+
+.todo-card p {
+  margin: 4px 0;
+}
